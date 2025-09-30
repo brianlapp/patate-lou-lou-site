@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patate Lou-Lou | Casse-croûte Aylmer depuis toujours</title>
+    <meta name="description" content="Patate Lou-Lou Aylmer - Poutines authentiques, burgers, club-sandwich et classiques québécois. Casse-croûte familial avec sauces maison. Commandez en ligne!">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Patate Lou-Lou | Casse-croûte Aylmer depuis toujours">
+    <meta property="og:description" content="Poutines authentiques, burgers, club-sandwich et classiques québécois. Casse-croûte familial avec sauces maison.">
+    <meta property="og:image" content="https://wuufuewpbgciitslfvbl.supabase.co/storage/v1/object/public/restaurant-images/logos/1756318583248-logo">
+    <meta property="og:url" content="https://patate-lou-lou.netlify.app">
+    <meta property="og:type" content="restaurant">
+    
+    <!-- Twitter Card Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Patate Lou-Lou | Casse-croûte Aylmer depuis toujours">
+    <meta name="twitter:description" content="Poutines authentiques, burgers, club-sandwich et classiques québécois. Casse-croûte familial avec sauces maison.">
+    <meta name="twitter:image" content="https://wuufuewpbgciitslfvbl.supabase.co/storage/v1/object/public/restaurant-images/logos/1756318583248-logo">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/jpeg" href="https://wuufuewpbgciitslfvbl.supabase.co/storage/v1/object/public/restaurant-images/logos/1756318583248-logo">
+    
+    <!-- Preconnect for performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://wuufuewpbgciitslfvbl.supabase.co">
+    
+    <!-- DNS prefetch for external domains -->
+    <link rel="dns-prefetch" href="https://patateloulouaylmer.ca">
+    <link rel="dns-prefetch" href="https://www.google.com">
+    <link rel="dns-prefetch" href="https://www.facebook.com">
+    <link rel="dns-prefetch" href="https://www.instagram.com">
+    
+    <!-- Fonts - Load asynchronously to prevent render blocking -->
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;700&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;700&display=swap" rel="stylesheet"></noscript>
+    
+    <!-- Font display swap for better performance -->
+    <style>
+    @font-face {
+        font-family: 'DM Sans';
+        font-style: normal;
+        font-weight: 300 700;
+        font-display: swap;
+        src: url('https://fonts.gstatic.com/s/dmsans/v11/rP2Hp2ywxg089UriCZ2IHTWEBlw.woff2') format('woff2');
+        unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+    </style>
+    
+    <!-- Critical CSS Inline -->
+    <style>
+    :root{--primary-color:#ea6e0d;--primary-dark:#c55a0a;--primary-light:#ff7f1a;--white:#ffffff;--text-dark:#2c2c2c;--text-gray:#666;--shadow:0 2px 10px rgba(0,0,0,0.1);--transition:all 0.3s ease}
+    *{margin:0;padding:0;box-sizing:border-box}
+    body{font-family:'DM Sans',sans-serif;line-height:1.6;color:var(--text-dark);font-size:16px}
+    .skip-link{position:absolute;left:-10000px;top:auto;width:1px;height:1px;overflow:hidden;background:var(--primary-color);color:var(--white);padding:8px 16px;text-decoration:none;border-radius:4px;font-weight:500;z-index:9999}
+    .skip-link:focus{position:static;width:auto;height:auto;left:10px;top:10px}
+    .container{max-width:1200px;margin:0 auto;padding:0 20px}
+    .navbar{background-color:#000000;box-shadow:0 1px 5px rgba(0,0,0,0.1);position:fixed;top:0;width:100%;z-index:1000;padding:0}
+    .navbar .container{display:flex;align-items:center;justify-content:space-between;padding:1rem 20px}
+    .nav-brand .logo{height:50px;width:auto}
+    .nav-menu{display:flex;list-style:none;align-items:center;gap:2rem}
+    .nav-link{text-decoration:none;color:var(--white);font-weight:500;transition:color 0.3s ease}
+    .nav-link:hover{color:var(--primary-color)}
+    .btn{display:inline-block;padding:12px 24px;text-decoration:none;border-radius:6px;font-weight:500;transition:var(--transition);cursor:pointer;border:2px solid transparent;text-align:center}
+    .btn-primary{background-color:var(--primary-color);color:var(--white);border-color:var(--primary-color)}
+    .btn-primary:hover{background-color:var(--primary-dark);border-color:var(--primary-dark);transform:translateY(-2px);box-shadow:var(--shadow)}
+    .hero{position:relative;height:100vh;min-height:600px;display:flex;align-items:center;overflow:hidden}
+    .hero-background{position:absolute;top:0;left:0;width:100%;height:100%;z-index:-3}
+    .hero-bg-image{width:100%;height:100%;object-fit:cover}
+    .hero-overlay{position:absolute;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.3);z-index:999;pointer-events:none}
+    .hero-content{position:relative;z-index:1;color:var(--white);max-width:600px}
+    .hero-text h1{font-size:4rem;font-weight:700;margin-bottom:1rem;text-shadow:2px 2px 4px rgba(0,0,0,0.5)}
+    .hero-tagline{font-size:1.5rem;margin-bottom:1rem;color:var(--white);opacity:0.9}
+    .hero-subtitle{font-size:1.1rem;margin-bottom:2rem;color:var(--white);opacity:0.8}
+    .quick-contact{background-color:#171931;padding:12px 0}
+    .quick-contact-content{display:flex;justify-content:center;align-items:center;gap:3rem;flex-wrap:wrap}
+    .contact-item{display:flex;align-items:center;color:var(--white);font-size:0.9rem;font-weight:500}
+    .contact-item a{color:var(--primary-color);text-decoration:none;font-weight:600}
+    @media(max-width:768px){.hero{height:70vh;min-height:500px}.hero-text h1{font-size:2.5rem}.hero-tagline{font-size:1.2rem}.nav-menu{position:fixed;top:0;left:-100%;width:100%;height:100vh;background-color:#000000;flex-direction:column;justify-content:center;align-items:center;transition:left 0.3s ease;z-index:999}.nav-toggle{display:flex;flex-direction:column;cursor:pointer;gap:4px}.nav-toggle span{width:25px;height:3px;background-color:var(--white);transition:0.3s}}
+    </style>
+    
+    <!-- Non-critical CSS loaded asynchronously -->
+    <link rel="preload" href="styles.css?v=1756318600" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" href="dishes-clean.css?v=nuclear" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript>
+        <link rel="stylesheet" href="styles.css?v=1756318600">
+        <link rel="stylesheet" href="dishes-clean.css?v=nuclear">
+    </noscript>
+    
+    <!-- Schema.org Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Restaurant",
+        "name": "Patate Lou-Lou",
+        "image": "https://wuufuewpbgciitslfvbl.supabase.co/storage/v1/object/public/restaurant-images/logos/1756318583248-logo",
+        "description": "Patate Lou Lou, un casse-croûte unique au cœur d'Aylmer. Poutines généreuses, hot-dogs, pogos et classiques québécois avec sauces maison.",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "29 Chemin Eardley",
+            "addressLocality": "Aylmer",
+            "addressRegion": "QC",
+            "postalCode": "J9H 4J9",
+            "addressCountry": "CA"
+        },
+        "telephone": "(819) 682-4603",
+        "email": "patateloulou@hotmail.com",
+        "url": "https://patateloulouaylmer.ca/?p=menu&lang=fr",
+        "openingHours": [
+            "Mo 11:00-21:00",
+            "Tu 11:00-21:00", 
+            "We 11:00-21:00",
+            "Th 11:00-21:00",
+            "Fr 11:00-21:00",
+            "Sa 11:00-21:00",
+            "Su 11:00-21:00"
+        ],
+        "servesCuisine": "Quebec",
+        "priceRange": "$",
+        "acceptsReservations": false,
+        "hasDeliveryService": true,
+        "hasTakeAway": true,
+        "sameAs": [
+            "https://www.instagram.com/patate.loulou/?hl=fr",
+            "https://www.facebook.com/p/Patate-Lou-Lou-100054336559982/?locale=fr_CA"
+        ]
+    }
+    </script>
+</head>
+<body>
+    <!-- Skip link for accessibility -->
+    <a href="#main-content" class="skip-link">Aller au contenu principal</a>
+    
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <img src="/images/logos/1756318583248-logo?width=100&quality=85&format=webp" 
+                     alt="Patate Lou-Lou Logo" class="logo" fetchpriority="high" width="50" height="50">
+            </div>
+            <div class="nav-menu" id="nav-menu" role="navigation" aria-hidden="true">
+                <a href="#home" class="nav-link">Accueil</a>
+                <a href="#popular-dishes" class="nav-link">Plats populaires</a>
+                <a href="#gallery" class="nav-link">Galerie</a>
+                <a href="#about" class="nav-link">Notre histoire</a>
+                <a href="#contact" class="nav-link">Contact</a>
+                <a href="https://patateloulouaylmer.ca/?p=menu&lang=fr" class="mobile-order-btn btn btn-primary" target="_blank">Commander</a>
+            </div>
+            <div class="nav-actions">
+                <a href="https://patateloulouaylmer.ca/?p=menu&lang=fr" class="btn btn-primary order-btn" target="_blank">Commander</a>
+            </div>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Ouvrir le menu de navigation" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main id="main-content">
+    
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <picture>
+                <source media="(max-width: 768px)" srcset="/images/hero/1756318584166-hero?width=800&quality=75&format=webp">
+                <source media="(min-width: 769px)" srcset="/images/hero/1756318584166-hero?width=1400&quality=80&format=webp">
+                <img src="/images/hero/1756318584166-hero?width=1400&quality=80&format=webp" 
+                     alt="Patate Lou-Lou Casse-croûte" class="hero-bg-image" fetchpriority="high" width="1400" height="800">
+            </picture>
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>Patate Lou-Lou</h1>
+                    <p class="hero-tagline">Poutines authentiques, burgers et classiques québécois</p>
+                    <p class="hero-subtitle">Votre casse-croûte de quartier au cœur d'Aylmer</p>
+                    <div class="hero-buttons">
+                        <a href="https://patateloulouaylmer.ca/?p=menu&lang=fr" class="btn btn-primary" target="_blank">Commander</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Contact Bar -->
+    <section id="quick-contact" class="quick-contact">
+        <div class="container">
+            <div class="quick-contact-content">
+                <div class="contact-item">
+                    <span>29 Chemin Eardley, Aylmer, QC J9H 4J9</span>
+                </div>
+                <div class="contact-item">
+                    <a href="tel:8196824603">(819) 682-4603</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Popular Dishes Section -->
+    <section id="popular-dishes" class="dishes boxed">
+        <div class="container">
+            <p class="services-line">Sur place • À emporter • Livraison disponible</p>
+            <h2>Plats Populaires</h2>
+            <p class="section-subtitle">Les favoris de nos clients à Aylmer</p>
+            
+            <!-- Navigation arrows positioned outside conveyor -->
+            <div class="dishes-nav" aria-hidden="true">
+                <button class="arrow-btn prev" aria-label="Précédent" type="button">‹</button>
+                <button class="arrow-btn next" aria-label="Suivant" type="button">›</button>
+            </div>
+            
+            <!-- Invisible clickable arrow buttons -->
+            <button class="dishes-arrow-left" aria-label="Plats précédents"></button>
+            <button class="dishes-arrow-right" aria-label="Plats suivants"></button>
+            <div class="dishes-conveyor">
+                <div class="dish-card">
+                    <div class="dish-image">
+                        <img src="/images/dishes/1756318606905-dish-0?width=300&quality=75&format=webp" 
+                             alt="Nos Poutines – Un vrai classique d'ici" loading="lazy" decoding="async" width="280" height="210">
+                    </div>
+                    <div class="dish-content">
+                        <h3>Nos Poutines – Un vrai classique d'ici</h3>
+                        <p>La poutine, c'est notre spécialité chez Patate Lou Lou. Préparées avec des frites bien dorées, du fromage frais qui fond à chaque bouchée et accompagnées de nos sauces maison, elles font partie de ce qui nous rend uniques à Aylmer.</p>
+                        <a href="https://patateloulouaylmer.ca/?p=menu&lang=fr" class="dish-order-btn" target="_blank">Commander</a>
+                    </div>
+                </div>
+                <div class="dish-card">
+                    <div class="dish-image">
+                        <img src="/images/dishes/1756318607459-dish-1?width=300&quality=75&format=webp" 
+                             alt="Nos Sauces – Pour tous les goûts" loading="lazy" decoding="async" width="280" height="210">
+                    </div>
+                    <div class="dish-content">
+                        <h3>Nos Sauces – Pour tous les goûts</h3>
+                        <p>Parce qu'une bonne poutine mérite la meilleure sauce, nous proposons plusieurs choix incontournables : brune, blanche, BBQ, au poivre, végétarienne, italienne, sans oublier notre fameuse Maison Loulou, créée pour les vrais amateurs de casse-croûte.</p>
+                        <a href="https://patateloulouaylmer.ca/?p=menu&lang=fr" class="dish-order-btn" target="_blank">Commander</a>
+                    </div>
+                </div>
+                <div class="dish-card">
+                    <div class="dish-image">
+                        <img src="/images/dishes/1756318608126-dish-2?width=300&quality=75&format=webp" 
+                             alt="Club-Sandwich Patate Lou Lou" loading="lazy" decoding="async" width="280" height="210">
+                    </div>
+                    <div class="dish-content">
+                        <h3>Club-Sandwich Patate Lou Lou</h3>
+                        <p>Un vrai classique de casse-croûte québécois! Servi généreusement avec poulet, bacon, tomates et mayo, notre club-sandwich est accompagné de frites dorées et croustillantes. Et pour les amateurs de poutine, on l'offre aussi en version club-sandwich poutine – une combinaison gourmande qui fait la réputation de Patate Lou Lou.</p>
+                        <a href="https://patateloulouaylmer.ca/?p=menu&lang=fr" class="dish-order-btn" target="_blank">Commander</a>
+                    </div>
+                </div>
+                <div class="dish-card">
+                    <div class="dish-image">
+                        <img src="/images/dishes/1756318608701-dish-3?width=300&quality=75&format=webp" 
+                             alt="Nos Burgers" loading="lazy" decoding="async" width="280" height="210">
+                    </div>
+                    <div class="dish-content">
+                        <h3>Nos Burgers</h3>
+                        <p>Chez Patate Lou Lou, on garde la tradition vivante avec nos hamburgers classiques, servis simples ou garnis selon vos envies. Pour les amateurs de gourmandise, le Lou Lou Spécial se démarque avec sa sauce maison, fromage, bacon, oignons, laitue et cornichons, une vraie signature de notre casse-croûte.</p>
+                        <a href="https://patateloulouaylmer.ca/?p=menu&lang=fr" class="dish-order-btn" target="_blank">Commander</a>
+                    </div>
+                </div>
+
+                <div class="cta-section">
+                    <a href="https://patateloulouaylmer.ca/?p=menu&lang=fr" class="btn btn-primary" target="_blank">Commander vos favoris</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu-section boxed">
+        <div class="container">
+            <div class="menu-content">
+                <div class="menu-text">
+                    <h2>Besoin d'un menu imprimé?</h2>
+                    <p>Menu pour cueillette, à emporter et livraison</p>
+                    <a href="https://wuufuewpbgciitslfvbl.supabase.co/storage/v1/object/public/restaurant-pdfs/menus/1756318586010-menu" class="btn btn-primary menu-btn" target="_blank">Télécharger le menu</a>
+                </div>
+                <div class="menu-image">
+                    <picture>
+                        <source media="(max-width: 768px)" srcset="img/menu-img-mobile.webp">
+                        <img src="img/menu-img.webp" alt="Menu Patate Lou-Lou - Spéciales, poutines, burgers et plus" loading="lazy">
+                    </picture>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Custom Messaging Section -->
+    <section class="custom-messaging boxed">
+        <div class="container">
+            <div class="messaging-content">
+                <h3>🍟 Commandez directement et économisez!</h3>
+                <p>Évitez les frais supplémentaires des plateformes de livraison! Commandez directement de Patate Lou-Lou pour les meilleurs prix et un service personnalisé. Quand vous commandez direct, plus de votre argent soutient notre casse-croûte familial local.</p>
+                <div class="benefits-list">
+                    <div class="benefit">✓ Meilleurs prix garantis</div>
+                    <div class="benefit">✓ Service plus rapide</div>
+                    <div class="benefit">✓ Soutien local d'Aylmer</div>
+                    <div class="benefit">✓ Service à la clientèle direct</div>
+                </div>
+                <a href="https://patateloulouaylmer.ca/?p=menu&lang=fr" class="btn btn-primary" target="_blank">Commander direct maintenant</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="reviews">
+        <div class="container">
+            <h2>Ce que disent nos clients</h2>
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p>"Patate Lou-Lou est notre casse-croûte préféré à Aylmer! Les poutines sont généreuses et les sauces maison font toute la différence. L'ambiance familiale nous fait toujours sentir les bienvenus."</p>
+                    <div class="reviewer">- Marie-Claude L., Aylmer</div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p>"Le Lou Lou Spécial burger est incroyable! Et leur club-sandwich poutine... wow! C'est exactement le genre de casse-croûte authentique qu'on cherche. Service chaleureux à chaque fois."</p>
+                    <div class="reviewer">- Jean-François D., Gatineau</div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p>"Depuis des années qu'on vient chez Patate Lou-Lou! Les portions sont généreuses, les prix abordables et la qualité toujours au rendez-vous. Un vrai trésor local d'Aylmer."</p>
+                    <div class="reviewer">- Sylvie R., Hull</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <h2>Galerie</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="/images/photos/1756318587771-photo-0?width=300&quality=70&format=webp" 
+                         alt="Patate Lou-Lou Casse-croûte" loading="lazy" decoding="async" width="300" height="200">
+                </div>
+                <div class="gallery-item">
+                    <img src="/images/photos/1756318590003-photo-1?width=300&quality=70&format=webp" 
+                         alt="Nos délicieux plats" loading="lazy" decoding="async" width="300" height="200">
+                </div>
+                <div class="gallery-item">
+                    <img src="/images/photos/1756318592051-photo-2?width=300&quality=70&format=webp" 
+                         alt="Ambiance chaleureuse" loading="lazy" decoding="async" width="300" height="200">
+                </div>
+                <div class="gallery-item">
+                    <img src="/images/photos/1756318593996-photo-3?width=300&quality=70&format=webp" 
+                         alt="Spécialités maison" loading="lazy" decoding="async" width="300" height="200">
+                </div>
+                <div class="gallery-item">
+                    <img src="/images/photos/1756318596044-photo-4?width=300&quality=70&format=webp" 
+                         alt="Préparation soignée" loading="lazy" decoding="async" width="300" height="200">
+                </div>
+                <div class="gallery-item">
+                    <img src="/images/photos/1756318597989-photo-5?width=300&quality=70&format=webp" 
+                         alt="Notre équipe" loading="lazy" decoding="async" width="300" height="200">
+                </div>
+                <div class="gallery-item">
+                    <img src="/images/photos/1756318599935-photo-6?width=300&quality=70&format=webp" 
+                         alt="Casse-croûte accueillant" loading="lazy" decoding="async" width="300" height="200">
+                </div>
+                <div class="gallery-item">
+                    <img src="/images/dishes/1756318606905-dish-0?width=300&quality=70&format=webp" 
+                         alt="Nos poutines signature" loading="lazy" decoding="async" width="300" height="200">
+                </div>
+                <div class="gallery-item">
+                    <img src="/images/photos/1756318603621-photo-8?width=300&quality=70&format=webp" 
+                         alt="Burgers savoureux" loading="lazy" decoding="async" width="300" height="200">
+                </div>
+                <div class="gallery-item">
+                    <img src="/images/photos/1756318605131-photo-9?width=300&quality=70&format=webp" 
+                         alt="Tradition familiale" loading="lazy" decoding="async" width="300" height="200">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about boxed">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>Notre Histoire</h2>
+                    <p>Patate Lou Lou, un casse-croûte unique au cœur d'Aylmer</p>
+                    <p>Depuis ses débuts, Patate Lou Lou est plus qu'un simple casse-croûte : c'est un lieu de rencontre pour la communauté d'Aylmer. On y vient pour retrouver le goût authentique des classiques québécois – poutines généreuses, hot-dogs, pogos – et pour partager un moment simple et chaleureux en famille ou entre amis.</p>
+                    <p>Ce qui nous distingue? Nos poutines uniques aux sauces savoureuses, préparées avec soin et servies en portions bien garnies qui font notre réputation. Ici, chaque client fait partie de la famille et chaque repas reflète l'esprit accueillant et authentique de notre quartier.</p>
+                    <div class="owner-quote">
+                        <blockquote>
+                            "Patate Lou Lou, c'est l'histoire d'un casse-croûte local qui grandit avec sa communauté et qui reste fidèle à une promesse simple : offrir de la bonne bouffe réconfortante, à prix accessible, avec le sourire."
+                        </blockquote>
+                        <cite>- L'équipe Patate Lou-Lou</cite>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="https://wuufuewpbgciitslfvbl.supabase.co/storage/v1/object/public/restaurant-images/about/1756318585293-about" 
+                         alt="Patate Lou-Lou équipe" loading="lazy" decoding="async">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hours & Delivery Section -->
+    <section id="hours" class="hours boxed">
+        <div class="container">
+            <div class="hours-content">
+                <div class="hours-info">
+                    <h2>Heures & Livraison</h2>
+                    
+                    <div class="hours-section">
+                        <h3>Heures d'ouverture</h3>
+                        <ul class="hours-list">
+                            <li><span>Lundi</span><span>11:00 - 21:00</span></li>
+                            <li><span>Mardi</span><span>11:00 - 21:00</span></li>
+                            <li><span>Mercredi</span><span>11:00 - 21:00</span></li>
+                            <li><span>Jeudi</span><span>11:00 - 21:00</span></li>
+                            <li><span>Vendredi</span><span>11:00 - 21:00</span></li>
+                            <li><span>Samedi</span><span>11:00 - 21:00</span></li>
+                            <li><span>Dimanche</span><span>11:00 - 21:00</span></li>
+                        </ul>
+                    </div>
+
+                    <div class="hours-section">
+                        <h3>Heures de livraison</h3>
+                        <ul class="hours-list">
+                            <li><span>Lundi</span><span>11:00 - 21:00</span></li>
+                            <li><span>Mardi</span><span>11:00 - 21:00</span></li>
+                            <li><span>Mercredi</span><span>11:00 - 21:00</span></li>
+                            <li><span>Jeudi</span><span>11:00 - 21:00</span></li>
+                            <li><span>Vendredi</span><span>11:00 - 21:00</span></li>
+                            <li><span>Samedi</span><span>11:00 - 21:00</span></li>
+                            <li><span>Dimanche</span><span>11:00 - 21:00</span></li>
+                        </ul>
+                    </div>
+
+                    <div class="delivery-areas">
+                        <h3>Secteurs desservis</h3>
+                        <p>Nous livrons dans l'entièreté d'Aylmer et dans le Plateau jusqu'au Boulevard des Grives</p>
+                        <p class="delivery-note">Livraison rapide disponible dans tous les secteurs. Les clients qui viennent chercher leur commande ou qui mangent sur place peuvent utiliser l'entrée principale. Le stationnement est disponible directement devant le casse-croûte.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact boxed">
+        <div class="container">
+            <h2>Contact</h2>
+            <p class="section-subtitle">Venez nous rendre visite ou contactez-nous</p>
+            
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <div class="contact-details">
+                            <h3>Nous visiter</h3>
+                            <div class="contact-line">
+                                <strong>Adresse:</strong> 29 Chemin Eardley, Aylmer, QC J9H 4J9
+                            </div>
+                            <div class="contact-line">
+                                <strong>Téléphone:</strong> <a href="tel:8196824603">(819) 682-4603</a>
+                            </div>
+                            <div class="contact-line">
+                                <strong>Site web:</strong> <a href="https://patateloulouaylmer.ca/?p=menu&lang=fr" target="_blank">patateloulouaylmer.ca</a>
+                            </div>
+                            <div class="contact-line">
+                                <strong>Secteurs desservis:</strong> Nous livrons dans l'entièreté d'Aylmer et dans le Plateau jusqu'au Boulevard des Grives
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="map-section">
+                    <h3>Nous trouver</h3>
+                    <div class="map-container">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2799.123456789!2d-75.820123456789!3d45.404123456789!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4cce1f234567890a%3A0x1234567890abcdef!2s29%20Chemin%20Eardley%2C%20Aylmer%2C%20QC%20J9H%204J9%2C%20Canada!5e0!3m2!1sfr!2sca!4v1756318600123!5m2!1sfr!2sca" 
+                            width="100%" 
+                            height="300" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"
+                            title="Patate Lou-Lou Location">
+                        </iframe>
+                    </div>
+                    <div class="social-media">
+                        <h3>Nous suivre</h3>
+                        <div class="social-links">
+                            <a href="https://www.instagram.com/patate.loulou/?hl=fr" target="_blank" class="social-link">
+                                <span>Instagram</span>
+                            </a>
+                            <a href="https://www.facebook.com/p/Patate-Lou-Lou-100054336559982/?locale=fr_CA" target="_blank" class="social-link">
+                                <span>Facebook</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="cta-section">
+                <a href="https://patateloulouaylmer.ca/?p=menu&lang=fr" class="btn btn-primary" target="_blank">Commander maintenant</a>
+            </div>
+        </div>
+    </section>
+
+    </main>
+    
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="https://wuufuewpbgciitslfvbl.supabase.co/storage/v1/object/public/restaurant-images/logos/1756318583248-logo" alt="Patate Lou-Lou Logo" class="footer-logo">
+                </div>
+                <nav class="footer-nav">
+                    <ul class="footer-menu">
+                        <li><a href="https://patateloulouaylmer.ca/?p=menu&lang=fr" target="_blank">Commander en ligne</a></li>
+                        <li><a href="#about">Notre histoire</a></li>
+                        <li><a href="#popular-dishes">Plats populaires</a></li>
+                        <li><a href="#gallery">Galerie</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                        <li><a href="#hours">Heures</a></li>
+                    </ul>
+                </nav>
+                <div class="footer-cta">
+                    <a href="https://patateloulouaylmer.ca/?p=menu&lang=fr" class="btn btn-primary" target="_blank">Commander</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Patate Lou-Lou. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,127 @@
+{
+  "restaurant": {
+    "id": "911464be-db6c-4388-a6d4-556f45865293",
+    "name": "Patate Lou-Lou",
+    "logo_url": "https://wuufuewpbgciitslfvbl.supabase.co/storage/v1/object/public/restaurant-images/logos/1756318583248-logo",
+    "hero_image_url": "https://wuufuewpbgciitslfvbl.supabase.co/storage/v1/object/public/restaurant-images/hero/1756318584166-hero",
+    "address": "29 Chemin Eardley Aylmer, QC J9H 4J9, Canada",
+    "email": "patateloulou@hotmail.com",
+    "phone": "(819) 682-4603",
+    "website": "https://patateloulouaylmer.ca/",
+    "online_ordering_url": "https://patateloulouaylmer.ca/",
+    "founded_year": "",
+    "story": "Patate Lou Lou, un casse-croûte unique au cœur d’Aylmer\n\nDepuis ses débuts, Patate Lou Lou est plus qu’un simple casse-croûte : c’est un lieu de rencontre pour la communauté d’Aylmer. On y vient pour retrouver le goût authentique des classiques québécois – poutines généreuses, hot-dogs, pogos – et pour partager un moment simple et chaleureux en famille ou entre amis.\n\nCe qui nous distingue? Nos poutines uniques aux sauces savoureuses, préparées avec soin et servies en portions bien garnies qui font notre réputation. Ici, chaque client fait partie de la famille et chaque repas reflète l’esprit accueillant et authentique de notre quartier.\n\nPatate Lou Lou, c’est l’histoire d’un casse-croûte local qui grandit avec sa communauté et qui reste fidèle à une promesse simple : offrir de la bonne bouffe réconfortante, à prix accessible, avec le sourire.",
+    "owner_quote": "",
+    "about_image_url": "https://wuufuewpbgciitslfvbl.supabase.co/storage/v1/object/public/restaurant-images/about/1756318585293-about",
+    "menu_pdf_url": "https://wuufuewpbgciitslfvbl.supabase.co/storage/v1/object/public/restaurant-pdfs/menus/1756318586010-menu",
+    "status": "submitted",
+    "created_at": "2025-08-27T18:16:49.448218+00:00",
+    "updated_at": "2025-08-27T18:16:49.448218+00:00"
+  },
+  "operations": {
+    "hours": "Lundi: 11 a.m.–9 p.m.\nMardi:\t11 a.m.–9 p.m.\nMercredi:\t11 a.m.–9 p.m.\nJeudi:\t11 a.m.–9 p.m.\nVendredi:\t11 a.m.–9 p.m.\nSamedi: 11 a.m.–9 p.m.\nDimanche: 11 a.m.–9 p.m.\n\n",
+    "delivery_areas": "J9H, J9J",
+    "delivery_instructions": ""
+  },
+  "social_media": {
+    "instagram": "https://www.instagram.com/patate.loulou/?hl=fr",
+    "facebook": "https://www.facebook.com/p/Patate-Lou-Lou-100054336559982/?locale=fr_CA",
+    "twitter": ""
+  },
+  "popular_dishes": [
+    {
+      "id": "702c8483-d687-46de-be5a-b43363cdfc30",
+      "name": "Nos Poutines – Un vrai classique d’ici",
+      "description": "La poutine, c’est notre spécialité chez Patate Lou Lou. Préparées avec des frites bien dorées, du fromage frais qui fond à chaque bouchée et accompagnées de nos sauces maison, elles font partie de ce qui nous rend uniques à Aylmer.",
+      "image_url": "https://wuufuewpbgciitslfvbl.supabase.co/storage/v1/object/public/restaurant-images/dishes/1756318606905-dish-0",
+      "display_order": 0
+    },
+    {
+      "id": "d0f9ee90-6356-4ef8-88e8-9343e073b998",
+      "name": "Nos Sauces – Pour tous les goûts",
+      "description": "Parce qu’une bonne poutine mérite la meilleure sauce, nous proposons plusieurs choix incontournables : brune, blanche, BBQ, au poivre, végétarienne, italienne, sans oublier notre fameuse Maison Loulou, créée pour les vrais amateurs de casse-croûte.",
+      "image_url": "https://wuufuewpbgciitslfvbl.supabase.co/storage/v1/object/public/restaurant-images/dishes/1756318607459-dish-1",
+      "display_order": 1
+    },
+    {
+      "id": "41bbbfaa-6b57-40cc-aad1-de22e7ccc1f9",
+      "name": "Club-Sandwich Patate Lou Lou",
+      "description": "Un vrai classique de casse-croûte québécois! Servi généreusement avec poulet, bacon, tomates et mayo, notre club-sandwich est accompagné de frites dorées et croustillantes. Et pour les amateurs de poutine, on l’offre aussi en version club-sandwich poutine – une combinaison gourmande qui fait la réputation de Patate Lou Lou.",
+      "image_url": "https://wuufuewpbgciitslfvbl.supabase.co/storage/v1/object/public/restaurant-images/dishes/1756318608126-dish-2",
+      "display_order": 2
+    },
+    {
+      "id": "d34a3f1f-0cc5-45a5-a6d4-8123f69883ba",
+      "name": "Nos Burgers",
+      "description": "Chez Patate Lou Lou, on garde la tradition vivante avec nos hamburgers classiques, servis simples ou garnis selon vos envies. Pour les amateurs de gourmandise, le Lou Lou Spécial se démarque avec sa sauce maison, fromage, bacon, oignons, laitue et cornichons, une vraie signature de notre casse-croûte.\n\nOn propose aussi des choix qui plaisent à tous : burger au poulet régulier ou épicé, burger au poisson avec sauce tartare, un savoureux porc effiloché et même un veggie burger pour une option sans viande. Peu importe votre préférence, nos burgers sont toujours servis généreusement, avec le goût authentique qui fait la réputation de Patate Lou Lou à Aylmer.",
+      "image_url": "https://wuufuewpbgciitslfvbl.supabase.co/storage/v1/object/public/restaurant-images/dishes/1756318608701-dish-3",
+      "display_order": 3
+    }
+  ],
+  "deals": [],
+  "photos": [
+    {
+      "id": "1e1f1885-0b06-43bc-a11f-dbf74d9fa18e",
+      "image_url": "https://wuufuewpbgciitslfvbl.supabase.co/storage/v1/object/public/restaurant-images/photos/1756318587771-photo-0",
+      "display_order": 0
+    },
+    {
+      "id": "a975f9e1-7ecb-4f1a-8a71-5657006cc2d7",
+      "image_url": "https://wuufuewpbgciitslfvbl.supabase.co/storage/v1/object/public/restaurant-images/photos/1756318590003-photo-1",
+      "display_order": 1
+    },
+    {
+      "id": "70a6a66a-14a6-4244-9d99-618cbb80b143",
+      "image_url": "https://wuufuewpbgciitslfvbl.supabase.co/storage/v1/object/public/restaurant-images/photos/1756318592051-photo-2",
+      "display_order": 2
+    },
+    {
+      "id": "4b7b1f42-0487-4f74-8063-62d02527d11f",
+      "image_url": "https://wuufuewpbgciitslfvbl.supabase.co/storage/v1/object/public/restaurant-images/photos/1756318593996-photo-3",
+      "display_order": 3
+    },
+    {
+      "id": "e707f8e7-3554-4f80-800c-0f7ee2f46906",
+      "image_url": "https://wuufuewpbgciitslfvbl.supabase.co/storage/v1/object/public/restaurant-images/photos/1756318596044-photo-4",
+      "display_order": 4
+    },
+    {
+      "id": "5f340e06-2d41-45fb-a213-30faad119401",
+      "image_url": "https://wuufuewpbgciitslfvbl.supabase.co/storage/v1/object/public/restaurant-images/photos/1756318597989-photo-5",
+      "display_order": 5
+    },
+    {
+      "id": "e0469e8c-2831-4956-9e9f-4fedde3366c8",
+      "image_url": "https://wuufuewpbgciitslfvbl.supabase.co/storage/v1/object/public/restaurant-images/photos/1756318599935-photo-6",
+      "display_order": 6
+    },
+    {
+      "id": "5d91d07f-a047-4252-ad54-a1c38b15eacd",
+      "image_url": "https://wuufuewpbgciitslfvbl.supabase.co/storage/v1/object/public/restaurant-images/photos/1756318601881-photo-7",
+      "display_order": 7
+    },
+    {
+      "id": "72980ed5-f67d-4c45-a106-78df10b6917b",
+      "image_url": "https://wuufuewpbgciitslfvbl.supabase.co/storage/v1/object/public/restaurant-images/photos/1756318603621-photo-8",
+      "display_order": 8
+    },
+    {
+      "id": "78af8bf0-8ca2-4b95-ad71-023f778c2ff1",
+      "image_url": "https://wuufuewpbgciitslfvbl.supabase.co/storage/v1/object/public/restaurant-images/photos/1756318605131-photo-9",
+      "display_order": 9
+    }
+  ],
+  "additional_comments": "",
+  "integration_instructions": {
+    "branding": "Use restaurant.logo_url for brand logo placement throughout the site",
+    "hero_image": "Use restaurant.hero_image_url as a banner/header image on your homepage for visual impact",
+    "ordering_platform": "Use restaurant.online_ordering_url for all 'Order Now' and 'View Menu' buttons",
+    "menu_display": "Use restaurant.menu_pdf_url for downloadable menu links",
+    "deals_promotion": "Feature deals prominently on homepage and dedicated deals page",
+    "note": "The online_ordering_url connects to your unified ordering platform backend"
+  },
+  "export_metadata": {
+    "exported_at": "2025-09-03T13:06:33.722Z",
+    "export_version": "1.1"
+  }
+}
