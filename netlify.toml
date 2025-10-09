@@ -84,19 +84,19 @@
 # Redirects for SEO and user experience
 [[redirects]]
   from = "/menu"
-  to = "https://patateloulouaylmer.ca/"
+  to = "https://patateloulouaylmer.menu.ca/"
   status = 302
   force = true
 
 [[redirects]]
   from = "/order"
-  to = "https://patateloulouaylmer.ca/"
+  to = "https://patateloulouaylmer.menu.ca/"
   status = 302
   force = true
 
 [[redirects]]
   from = "/commander"
-  to = "https://patateloulouaylmer.ca/"
+  to = "https://patateloulouaylmer.menu.ca/"
   status = 302
   force = true
 

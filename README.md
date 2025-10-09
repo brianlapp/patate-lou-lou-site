@@ -47,7 +47,7 @@ Site web responsive pour Patate Lou-Lou, un casse-croûte familial authentique a
 
 - **Adresse**: 29 Chemin Eardley, Aylmer, QC J9H 4J9
 - **Téléphone**: (819) 682-4603
-- **Site**: https://patateloulouaylmer.ca/
+- **Site**: https://patateloulouaylmer.menu.ca/
 - **Secteurs**: Aylmer (J9H), Gatineau (J9J)
 
 ## 🚀 Déploiement
