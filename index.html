@@ -1,6 +1,12 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
+    <!-- 
+      ============================================
+      GA4 TRACKING UPDATE - October 16, 2025  
+      Measurement ID: G-0H57J0TKN5
+      ============================================
+    -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Patate Lou-Lou | Casse-croûte Aylmer depuis toujours</title>
@@ -88,6 +94,88 @@
         <link rel="stylesheet" href="styles.css?v=1756318600">
         <link rel="stylesheet" href="dishes-clean.css?v=nuclear">
     </noscript>
+    
+    <!-- Google tag (gtag.js) - GA4 -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-0H57J0TKN5"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      
+      gtag('config', 'G-0H57J0TKN5', {
+        'send_page_view': true,
+        'anonymize_ip': true,
+        'cookie_flags': 'SameSite=None;Secure'
+      });
+      
+      // Enhanced Event Tracking for Patate Lou-Lou
+      document.addEventListener('DOMContentLoaded', function() {
+        // Track phone calls
+        document.querySelectorAll('a[href^="tel:"]').forEach(function(el) {
+          el.addEventListener('click', function() {
+            gtag('event', 'phone_call', {
+              'event_category': 'engagement',
+              'event_label': 'Phone Click'
+            });
+          });
+        });
+        
+        // Track order button clicks
+        document.querySelectorAll('a[href*="commander"], a[href*="order"], a[href*="menu"], .order-btn, .btn-primary').forEach(function(el) {
+          if (el.textContent.includes('Commander') || el.textContent.includes('Commande') || el.textContent.includes('Order') || el.href.includes('menu')) {
+            el.addEventListener('click', function() {
+              gtag('event', 'order_click', {
+                'event_category': 'conversion',
+                'event_label': el.textContent.trim()
+              });
+            });
+          }
+        });
+        
+        // Track deal/special clicks
+        document.querySelectorAll('.deal-card, .special-card').forEach(function(el) {
+          el.addEventListener('click', function() {
+            var dealName = el.querySelector('h3, h4, .deal-title')?.textContent || 'Spécial';
+            gtag('event', 'deal_view', {
+              'event_category': 'engagement',
+              'event_label': dealName
+            });
+          });
+        });
+        
+        // Track dish order buttons
+        document.querySelectorAll('.dish-card a, .dish-order-btn').forEach(function(el) {
+          el.addEventListener('click', function() {
+            var dishName = el.closest('.dish-card')?.querySelector('h3, h4')?.textContent || 'Plat';
+            gtag('event', 'dish_order', {
+              'event_category': 'conversion',
+              'event_label': dishName
+            });
+          });
+        });
+        
+        // Track directions/map clicks
+        document.querySelectorAll('a[href*="google.com/maps"], a[href*="directions"], a[href*="itineraire"]').forEach(function(el) {
+          el.addEventListener('click', function() {
+            gtag('event', 'directions_click', {
+              'event_category': 'engagement',
+              'event_label': 'Google Maps'
+            });
+          });
+        });
+        
+        // Track social media clicks
+        document.querySelectorAll('a[href*="facebook"], a[href*="instagram"]').forEach(function(el) {
+          var platform = el.href.includes('facebook') ? 'Facebook' : 'Instagram';
+          el.addEventListener('click', function() {
+            gtag('event', 'social_click', {
+              'event_category': 'engagement',
+              'event_label': platform
+            });
+          });
+        });
+      });
+    </script>
     
     <!-- Schema.org Structured Data -->
     <script type="application/ld+json">
